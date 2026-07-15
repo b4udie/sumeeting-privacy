@@ -1,0 +1,19 @@
+index.html
+  s_769f8a0b4ea3a8::t_a904670ce654b6 1-97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "ed901e681bd6cdaa1a443d9e7c139b8bb92ac732",
+  "prompts": {},
+  "sessions": {
+    "s_769f8a0b4ea3a8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8778c520-6134-4be0-960c-5b76692cd2f2",
+        "model": "unknown"
+      },
+      "human_author": "Valentyn Bratkevych <valentyn.bratkevych@gen.tech>"
+    }
+  }
+}
